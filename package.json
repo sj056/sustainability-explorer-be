@@ -1,0 +1,24 @@
+{
+  "name": "sde-backend",
+  "version": "1.0.0",
+  "description": "Sustainable Data Explorer backend: normalises Ember yearly electricity data and serves it through an Express API",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "normalize": "node src/import/cli.js normalize",
+    "import:mongo": "node src/import/cli.js import-mongo"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "mongodb": "^7.9.1"
+  }
+}
